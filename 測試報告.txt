@@ -1,0 +1,10 @@
+奧爾樂透選號 PWA V1.0 - 靜態及沙盒測試
+基礎：V14-DC
+
+1. 原始內嵌 JavaScript：43 段，Node.js --check 全數通過
+2. pwa.js、sw.js：Node.js --check 通過
+3. manifest：包含獨立顯示模式、圖示、scope 和 start_url
+4. Service Worker 獨立模擬：靜態資源快取、離線首頁回應、外部台彩 API 不攔截、手動升級事件通過
+5. 設定備份／還原：沙盒 Chromium 中以獨立的 UI 測試頁確認 JSON 匯出、資料匯入和恢復通過
+6. 限制：此執行環境 Chromium 會封鎖本機／外部 URL，故未能在 HTTP/HTTPS 站點內完整驗證 Service Worker 及安裝流程。
+   iPhone Safari 與 Android Chrome 實機安裝、正式站點離線端到端驗證仍待部署後執行。

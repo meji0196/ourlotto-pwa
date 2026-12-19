@@ -1,0 +1,17 @@
+/* Discreet PWA controls appended to the existing settings dialog. */
+.aoer-pwa-settings{margin-top:14px;padding:14px;border:1px solid #d8d9d8;border-radius:14px;background:rgba(249,247,240,.93);color:#273b4d;max-width:100%;box-sizing:border-box}
+.aoer-pwa-settings h3{font-size:17px;font-weight:850;margin:0 0 8px}
+.aoer-pwa-settings p{font-size:13px;line-height:1.5;margin:6px 0 10px;word-break:break-word}
+.aoer-pwa-actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.aoer-pwa-actions button{cursor:pointer;border:1px solid #b7c8db;border-radius:10px;min-height:44px;padding:8px 6px;font-size:14px;font-weight:800;color:#254c7b;background:#fff;white-space:normal}
+.aoer-pwa-actions button:focus-visible{outline:3px solid #2c82df;outline-offset:2px}
+.aoer-pwa-actions button[hidden]{display:none!important}
+.aoer-pwa-settings small{display:block;color:#66707d;line-height:1.5;font-size:12px;margin-top:8px}
+#aoerPwaStatus{font-size:12px;min-height:32px;color:#365a7a}
+.aoer-pwa-update{position:fixed;z-index:120000;left:12px;right:12px;top:calc(9px + env(safe-area-inset-top,0px));max-width:520px;margin:auto;padding:12px 13px;display:flex;flex-wrap:wrap;align-items:center;gap:9px;border-radius:14px;border:1px solid #d5c494;background:#fff9e7;color:#243b55;box-shadow:0 8px 25px #233a4d35}
+.aoer-pwa-update strong{font-size:15px}.aoer-pwa-update span{font-size:12px;flex-basis:100%}
+.aoer-pwa-update button{border:1px solid #b5c6d3;border-radius:9px;padding:8px 12px;background:#fff;color:#205a86;font-weight:850;cursor:pointer}
+html[data-ui-theme="charcoal"] .aoer-pwa-settings{background:#495962;color:#edf3f6;border-color:#84929a}
+html[data-ui-theme="charcoal"] .aoer-pwa-settings p,html[data-ui-theme="charcoal"] .aoer-pwa-settings small{color:#e2e8eb}
+html[data-ui-theme="charcoal"] #aoerPwaStatus{color:#b9dcfa}
+html[data-ui-theme="charcoal"] .aoer-pwa-actions button{background:#c3c7ca;color:#253640;border-color:#a9b2b9}
